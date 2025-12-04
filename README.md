@@ -28,8 +28,8 @@ A SwiftUI iOS application that fetches and displays characters from the Rick and
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd yassir
+   git clone https://github.com/MeRabah/RickAndMorty_yassir.git
+   cd RickAndMorty_yassir
    ```
 
 2. **Open the project**
